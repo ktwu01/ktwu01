@@ -29,6 +29,8 @@ This is Koutian Wu (<ruby>吴叩天<rp>(</rp><rt>Wú Kòu Tiān</rt><rp>)</rp></
   </p>
 
 
+  <p align="center"><a href="https://www.youtube.com/watch?v=1J4scKjeUoI"><img src="https://img.youtube.com/vi/1J4scKjeUoI/hqdefault.jpg" alt="Benchmark Radar: Keeping a Living Map of AI Evaluation — Cohere Labs Open Science Community" width="320"></a><br><a href="https://benchmark-radar.org/talks/cohere-labs-2026/">Cohere Labs Open Science Community: <em>Benchmark Radar: Keeping a Living Map of AI Evaluation</em></a></p>
+
 - **[Provenance paper](https://arxiv.org/abs/2610.28655)**, NeurIPS 2026 AI-Native Academia Workshop, arXiv:2610.28655
 - Building **[Tacite.AI](https://tacite.ai)**
 - **[Contributor to Git's source code](https://github.com/git/git/commit/0bf506efd40251ebdc9ed829d8bb90d879d2c7aa)**
